@@ -1,0 +1,69 @@
+body {
+    background-color: #faf7fc;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    line-height: 1.6;
+}
+
+.site-name {
+    font-size: 24px;
+    font-weight: bold;
+    color: #6a1b9a;
+}
+
+nav {
+    background-color: #6a1b9a;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 30px;
+}
+
+.hero-title {
+    font-size: 32px;
+    color: #6a1b9a;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+}
+
+.btn {
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn-primary {
+    background-color: #6a1b9a;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #e1bee7;
+    color: #333333;
+}
+
+.quote-card {
+    background-color: #f3e5f5;
+    padding: 15px;
+    font-style: italic;
+}
+
+.quote-author {
+    font-weight: bold;
+}
+
+footer {
+    background-color: #6a1b9a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
